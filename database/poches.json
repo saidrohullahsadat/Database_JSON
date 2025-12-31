@@ -1,0 +1,14 @@
+{
+  "table_name": "poches",
+  "Row": ["pr_id", "co_id", "product_id", "employee_id", "amont", "quntity"],
+  "colom": [
+    {
+      "pr_id": "1",
+      "co_id": "1",
+      "product_id": "2",
+      "employee_id": "3",
+      "amont": "12",
+      "quntity": "20"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "table_name": "product",
+  "Row": ["id", "name", "price", "picture", "quntity"],
+  "calom": [
+    {
+      "id": "1",
+      "name": "dell",
+      "price": "200",
+      "quntity": "21",
+      "picture": "img.png"
+    }
+  ]
+}

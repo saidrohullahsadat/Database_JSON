@@ -1,0 +1,30 @@
+{
+    "title":"Employee",
+    "headar":["ID","Firstname","LastName","Password","Position","Premition"],
+    "data":[
+        {
+            "id":"1",
+            "firstname":"taha",
+            "lastname":"navidi",
+            "password":"Admin123",
+            "position":"admin",
+            "premition":["all"]
+        },
+        {
+            "id":"2",
+            "firstname":"kramudin",
+            "lastname":"kohstani",
+            "password":"Admin43321",
+            "position":"admin",
+            "premition":["all"]
+        },
+        {
+            "id":"3",
+            "firstname":"Emad",
+            "lastname":"gilani",
+            "password":"8",
+            "position":"admin",
+            "premition":["all"]
+        }
+    ]
+}

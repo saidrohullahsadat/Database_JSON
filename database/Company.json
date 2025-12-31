@@ -1,0 +1,21 @@
+{
+  "table_name": "company",
+  "Row": [
+    "co_id",
+    "co_name",
+    "co_location",
+    "co_country",
+    "co_addres",
+    "co_log"
+  ],
+  "colom": [
+    {
+      "id": "1",
+      "co_name": "D3f4lt",
+      "co_location": "Herat Afghanistan",
+      "co_addres": "Sharak Herat Afghanistan",
+      "co_country": "Afghanistan",
+      "co_log": "sadat "
+    }
+  ]
+}

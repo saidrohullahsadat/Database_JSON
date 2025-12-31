@@ -1,0 +1,13 @@
+{
+  "table_name": "employee",
+  "Row": ["id", "name", "lastname", "email", "addres"],
+  "calom": [
+    {
+      "id": "1",
+      "name": "ahmad",
+      "lastname": "sadat",
+      "email": "sadat3@gmail.com",
+      "addres": "herat Afghanistan"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "table_name": "Realation",
+  "Row": ["customar_id", "employee_id", "product_id", "timespam"],
+  "calom": [
+    {
+      "customar_id": "1",
+      "employee_id": "1",
+      "product_id": "3",
+      "timespam": "11/12/2025 10:02 pm"
+    }
+  ]
+}
